@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi,
 
-<!--
-**JimenezEM/JimenezEM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Emily, I'm a computer science engineer based in the US. 
 
-Here are some ideas to get you started:
+I enjoy building clean and real-world web applications. I usually work on front-end projects using **React** and **Vite**, creatig portfolio websites and freelance projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tools & Tech
+- React.js, Next.js, JavaScript, Tailwind, gsap
+- Vite
+- HTML5 & CSS
+- Python
+
+## How to reach me
+- GitHub: https://github.com/JimenezEM
+- LinkedIn: http://www.linkedin.com/in/emilyjimenezg
+- Gmail: emily.jimguz@gmail.com
+- Portfolio:
