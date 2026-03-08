@@ -2,8 +2,6 @@
 
 I'm Emily, I'm a computer science engineer based in the US. 
 
-I enjoy building clean and real-world web applications. I usually work on front-end projects using **React** and **Vite**, creatig portfolio websites and freelance projects.
-
 ---
 
 ## Tools & Tech
