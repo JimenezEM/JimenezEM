@@ -1,6 +1,6 @@
 # Hi,
 
-I'm Emily, I'm a computer science engineer based in the US. 
+I'm Emily, I'm a computer science engineer working on projects to learn new skills. 
 
 ---
 
